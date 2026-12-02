@@ -1,0 +1,14 @@
+# Local configuration and Apple exports must never be committed.
+local/
+*.shortcut
+*.wflow
+*.mobileconfig
+.env*
+*.log
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.heic
+.DS_Store
+__pycache__/
