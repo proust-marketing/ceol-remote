@@ -29,6 +29,6 @@ Publish only this README, README.fr.md, .gitignore, configure.py and CEOL_Remote
 - Denon manual: https://manuals.denon.com/DRAN4/EU/EN/
 - Independent DRA-N4 API research: https://github.com/bansieau/DRA-N4-API
 
-## License
+## Availability
 
-MIT is proposed; license selection pending maintainer approval. This preparation package is not yet a public release.
+CEOL Remote is available free of charge as a non-commercial project.
