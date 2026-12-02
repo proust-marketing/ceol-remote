@@ -29,4 +29,6 @@ Ne publier que les cinq fichiers sources de ce paquet après inspection des chan
 - Manuel Denon : https://manuals.denon.com/DRAN4/EU/FR/
 - Recherche indépendante : https://github.com/bansieau/DRA-N4-API
 
-Licence MIT proposée, à valider avant publication. Paquet de préparation, pas une version publique définitive.
+## Disponibilité
+
+CEOL Remote est disponible gratuitement dans le cadre d’un projet non commercial.
